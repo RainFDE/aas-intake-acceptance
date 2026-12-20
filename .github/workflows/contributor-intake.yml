@@ -1,0 +1,42 @@
+name: Contributor intake boundary
+on:
+  pull_request_target:
+    branches: [main]
+    paths:
+      - skills.json
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: 'Open PR number to inspect against its current main and exact submitted head'
+        required: true
+        type: number
+concurrency:
+  group: contributor-intake-${{ github.event.pull_request.number || inputs.pr_number || github.run_id }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  inspect-delta:
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          # Use trusted main workflow code even for PRs opened before intake was introduced.
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Install trusted schema validation dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Inspect exact submitted data using base code only
+        env:
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/run_contributor_intake.sh

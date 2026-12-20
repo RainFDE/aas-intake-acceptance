@@ -1,0 +1,80 @@
+name: Publish approved intake candidate
+on:
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: 'Open contributor PR number'
+        required: true
+        type: number
+      approved_digest:
+        description: 'Exact decision digest from the completed intake receipt'
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: contributor-publish-${{ inputs.pr_number }}
+  cancel-in-progress: false
+jobs:
+  reproduce:
+    if: github.repository == 'MertGedik35/awesome-agent-skills' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      registry: ${{ steps.handoff.outputs.registry }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Reproduce and validate the approved candidate
+        env:
+          PR_NUMBER: ${{ inputs.pr_number }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/run_contributor_intake.sh
+      - name: Compare exact approval and transfer bounded public registry records only
+        id: handoff
+        env:
+          PR_NUMBER: ${{ inputs.pr_number }}
+          APPROVED_DIGEST: ${{ inputs.approved_digest }}
+          GH_TOKEN: ${{ github.token }}
+        run: python -m scripts.intake_workflow_publish handoff
+  publish:
+    needs: reproduce
+    if: github.repository == 'MertGedik35/awesome-agent-skills' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35' && needs.reproduce.outputs.registry != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-dev.txt
+      - name: Reconstruct exact candidate offline
+        env:
+          PR_NUMBER: ${{ inputs.pr_number }}
+          APPROVED_DIGEST: ${{ inputs.approved_digest }}
+          APPROVED_REGISTRY: ${{ needs.reproduce.outputs.registry }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config --local credential.helper ''
+          git config --local --add credential.helper '!gh auth git-credential'
+          python -m scripts.intake_workflow_publish publish | tee -a "$GITHUB_STEP_SUMMARY"

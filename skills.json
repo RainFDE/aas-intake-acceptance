@@ -657,106 +657,6 @@
       "notes": "Pack-specific coordinator, not mandatory catalog policy. Supporting files statically reviewed; runtime not independently verified."
     },
     {
-      "id": "alapha888/agent-skills-en@code-review-checklist",
-      "name": "code-review-checklist",
-      "description": "Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable comments instead of style nitpicks.",
-      "category": "engineering",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/code-review-checklist",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/code-review-checklist/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "72b722cc7bf7062442c747316f4e7ca0b7187359",
-        "verified_on": "2026-12-20",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs access to the code or diff being reviewed.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@deep-research-framework",
-      "name": "deep-research-framework",
-      "description": "Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements.",
-      "category": "research",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/deep-research-framework",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/deep-research-framework/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "54863485bcf93348bbd6d2815fa6386775550b34",
-        "verified_on": "2026-12-20",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts or API keys required by the skill itself. Source gathering depends on whatever search or browsing tools the host agent provides.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@git-commit-message",
-      "name": "git-commit-message",
-      "description": "Generates conventional-commit messages from staged changes: type prefix plus English imperative subject (50 chars or fewer) plus optional body explaining why.",
-      "category": "devtools",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/git-commit-message",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/git-commit-message/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "0bf393e1703832c462cc801006f172da9d04d381",
-        "verified_on": "2026-12-20",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs git access to read the staged diff.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@meeting-notes",
-      "name": "meeting-notes",
-      "description": "Turns raw meeting notes into structured minutes: conclusion first, then decisions, action items and open questions, with an owner and deadline on every action item.",
-      "category": "productivity",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/meeting-notes",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/meeting-notes/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "50c3939ba55f1ad3ab8b326eaa0574f12a1883d0",
-        "verified_on": "2026-12-20",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@tech-writing-proofread",
-      "name": "tech-writing-proofread",
-      "description": "Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon and structure; returns an itemized Original to Suggestion to Reason list without rewriting the document.",
-      "category": "writing",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/tech-writing-proofread",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/tech-writing-proofread/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "f0a9f1a1988e5a93b61bb434b2fc3f7b4887b0b7",
-        "verified_on": "2026-12-20",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. English-language documents only.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
       "id": "angular/skills@angular-developer",
       "name": "angular-developer",
       "category": "frontend",
@@ -4625,6 +4525,106 @@
       "publisher_type": "community",
       "license": null,
       "compatibility": null
+    },
+    {
+      "id": "alapha888/agent-skills-en@code-review-checklist",
+      "name": "code-review-checklist",
+      "description": "Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable comments instead of style nitpicks.",
+      "category": "engineering",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/code-review-checklist",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/code-review-checklist/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "72b722cc7bf7062442c747316f4e7ca0b7187359",
+        "verified_on": "2026-12-20",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs access to the code or diff being reviewed.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@deep-research-framework",
+      "name": "deep-research-framework",
+      "description": "Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements.",
+      "category": "research",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/deep-research-framework",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/deep-research-framework/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "54863485bcf93348bbd6d2815fa6386775550b34",
+        "verified_on": "2026-12-20",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts or API keys required by the skill itself. Source gathering depends on whatever search or browsing tools the host agent provides.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@git-commit-message",
+      "name": "git-commit-message",
+      "description": "Generates conventional-commit messages from staged changes: type prefix plus English imperative subject (50 chars or fewer) plus optional body explaining why.",
+      "category": "devtools",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/git-commit-message",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/git-commit-message/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "0bf393e1703832c462cc801006f172da9d04d381",
+        "verified_on": "2026-12-20",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs git access to read the staged diff.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@meeting-notes",
+      "name": "meeting-notes",
+      "description": "Turns raw meeting notes into structured minutes: conclusion first, then decisions, action items and open questions, with an owner and deadline on every action item.",
+      "category": "productivity",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/meeting-notes",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/meeting-notes/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "50c3939ba55f1ad3ab8b326eaa0574f12a1883d0",
+        "verified_on": "2026-12-20",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@tech-writing-proofread",
+      "name": "tech-writing-proofread",
+      "description": "Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon and structure; returns an itemized Original to Suggestion to Reason list without rewriting the document.",
+      "category": "writing",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/tech-writing-proofread",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/tech-writing-proofread/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "f0a9f1a1988e5a93b61bb434b2fc3f7b4887b0b7",
+        "verified_on": "2026-12-20",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. English-language documents only.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
     }
   ],
   "sources": [
@@ -4637,11 +4637,6 @@
       "repository": "addyosmani/agent-skills",
       "repository_license": "MIT",
       "license_url": "https://github.com/addyosmani/agent-skills/blob/main/LICENSE"
-    },
-    {
-      "repository": "alapha888/agent-skills-en",
-      "repository_license": "MIT",
-      "license_url": "https://github.com/alapha888/agent-skills-en/blob/master/LICENSE"
     },
     {
       "repository": "angular/skills",
@@ -4807,6 +4802,11 @@
       "repository": "wshobson/agents",
       "repository_license": "MIT",
       "license_url": "https://github.com/wshobson/agents/blob/main/LICENSE"
+    },
+    {
+      "repository": "alapha888/agent-skills-en",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/alapha888/agent-skills-en/blob/master/LICENSE"
     }
   ]
 }

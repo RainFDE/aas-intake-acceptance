@@ -4360,6 +4360,66 @@
         "repository": "tubeagentkit/youtube-transcript-skills",
         "skill_path": "skills/youtube-transcript"
       }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@code-review-checklist",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "72b722cc7bf7062442c747316f4e7ca0b7187359",
+      "directory_tree": "0b61721ffbfe8e42a17ab6621dd6bd5dba6b49d7",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/code-review-checklist"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@deep-research-framework",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "54863485bcf93348bbd6d2815fa6386775550b34",
+      "directory_tree": "f75eed6d5b601e4204646532935b07c546d8d9bc",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/deep-research-framework"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@git-commit-message",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "0bf393e1703832c462cc801006f172da9d04d381",
+      "directory_tree": "d8c12aba66309d4fd3ceef55e865cad7975d7c1c",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/git-commit-message"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@meeting-notes",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "50c3939ba55f1ad3ab8b326eaa0574f12a1883d0",
+      "directory_tree": "d09090ba5a4a46dcdc7e610d76c9d8f4e79b6abc",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/meeting-notes"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@tech-writing-proofread",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "f0a9f1a1988e5a93b61bb434b2fc3f7b4887b0b7",
+      "directory_tree": "9316f9aabe15758eb9724ef828f72fdb5cd37eee",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/tech-writing-proofread"
+      }
     }
   ]
 }
